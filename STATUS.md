@@ -34,7 +34,7 @@ Files in the kit:
 
 ## Verification results
 
-- All 8 passing test groups in `tests/test_kit.py` pass: required files present, no stub or filler content, all local links resolve, 5 guide documents with 5,666 total words (>= 3,000), `index.html` is fillable and print-ready, `LICENSE` contains the exact copyright line `Copyright (c) 2026 Asdale Dynamics, LLC`, and `README.md` has a Usage section with copy-paste commands.
+- All 8 test groups in `tests/test_kit.py` pass: required files present, no stub or filler content, all local links resolve, 5 guide documents with 5,666 total words (>= 3,000), `index.html` is fillable and print-ready (invalid closing tag fixed), `LICENSE` contains the exact copyright line `Copyright (c) 2026 Asdale Dynamics, LLC`, and `README.md` has a Usage section with copy-paste commands.
 - Test command used: `python3 -m pytest tests/test_kit.py -v` (Python 3.13.5, pytest).
 - Result: 8 passed, 0 failed.
 

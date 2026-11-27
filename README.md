@@ -1,6 +1,6 @@
 # Identity Theft Freebies Kit
 
-A printable, fillable, no-account-required kit for identity-theft victims. Credit-freeze steps, FTC report, police report, creditor letters, and an account-alert checklist &mdash; all in one place.
+A printable, fillable, no-account-required kit for identity-theft victims. Credit-freeze steps, an FTC report, a police report, creditor letters, and an account-alert checklist — all in one place.
 
 Created by **Asdale Dynamics, LLC** (Indiana, formed October 2026), founded by Dylan Asdale, a registered nurse turned AI author. Asdale Dynamics publishes beginner-friendly AI education, books, and practical tools, including *The Massive AI Manual* and dylanasdale.github.io, which explain AI "like a friend would": plain English, step by step, never condescending.
 
@@ -21,37 +21,49 @@ Created by **Asdale Dynamics, LLC** (Indiana, formed October 2026), founded by D
 
 ## Usage
 
-Read the guides on screen, or print `index.html` and fill it in by hand.
+You do not need an account, an email address, or any special software. Everything works offline.
 
-### Option 1: Read the Markdown guides
+### Step 1: Read the overview
 
-Open any Markdown file in a text editor, Markdown viewer, or on GitHub:
+Start here to understand what identity theft is and how the kit fits together:
 
 ```
-# Start here
 cat overview.md
-
-# Credit freezes and fraud alerts
-cat credit-freeze.md
-
-# FTC report and police report
-cat ftc-police-report.md
-
-# Creditor and dispute letters
-cat creditor-letters.md
-
-# Account alert checklist
-cat account-alert-checklist.md
 ```
 
-### Option 2: Print the fillable HTML checklist
+### Step 2: Work through the guides in order
 
-1. Open `index.html` in any web browser (Chrome, Firefox, Safari, Edge).
-2. Tap the checkboxes on screen to mark progress, or leave them blank to check off on paper.
-3. Press `Ctrl+P` (Windows/Linux) or `Cmd+P` (Mac) to print.
-4. Choose "Save as PDF" or send to your printer. No account, no email, and no data is collected.
+Work through these guides one at a time. Each one builds on the last.
 
-### Option 3: Run the automated tests
+1. **Credit freezes** — stop new accounts from being opened in your name:
+   ```
+   cat credit-freeze.md
+   ```
+2. **FTC report and police report** — build your official identity-theft record:
+   ```
+   cat ftc-police-report.md
+   ```
+3. **Creditor letters** — notify creditors and dispute fraudulent charges:
+   ```
+   cat creditor-letters.md
+   ```
+4. **Account alert checklist** — work through every account and agency to alert:
+   ```
+   cat account-alert-checklist.md
+   ```
+
+### Step 3: Print the fillable checklist
+
+Open `index.html` in any web browser (Chrome, Firefox, Safari, or Edge). Tap the checkboxes on screen to track your progress, then print:
+
+- **Windows/Linux:** press `Ctrl+P`
+- **Mac:** press `Cmd+P`
+
+Choose "Save as PDF" or send to your printer. No account, no email, and no personal data is collected or transmitted.
+
+### Step 4: Run the automated tests (optional)
+
+All tests run offline and require no network access:
 
 ```
 python3 -m pytest tests/test_kit.py -v
@@ -62,8 +74,6 @@ Or, from the kit folder:
 ```
 pytest tests/test_kit.py -v
 ```
-
-All tests run offline and require no network access.
 
 ## Who this is for
 
