@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Identity Theft Freebies Kit — Printable Checklist</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  :root { --ink: #111827; --muted: #4b5563; --line: #d1d5db; --box: #e5e7eb; }
+  * { box-sizing: border-box; }
+  html { font-size: 11pt; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    line-height: 1.45;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+  .page { max-width: 210mm; margin: 0 auto; padding: 18mm 16mm 16mm; }
+  .page-break { page-break-before: always; }
+  h1 {
+    font-size: 18pt;
+    margin: 0 0 2mm 0;
+    color: #0f172a;
+    letter-spacing: 0.2px;
+  }
+  .subtitle { font-size: 10pt; color: var(--muted); margin: 0 0 4mm 0; }
+  h2 {
+    font-size: 12.5pt;
+    margin: 6mm 0 2mm 0;
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: 1mm;
+    page-break-after: avoid;
+  }
+  h3 { font-size: 11pt; margin: 4mm 0 1.5mm 0; page-break-after: avoid; }
+  p { margin: 0 0 2.5mm 0; font-size: 10pt; }
+  ul { margin: 1mm 0 3mm 0; padding-left: 6mm; }
+  li { margin-bottom: 1.2mm; font-size: 10pt; }
+  .small { font-size: 8.5pt; color: var(--muted); }
+  .credit {
+    margin-top: 8mm;
+    border-top: 1px solid var(--line);
+    padding-top: 2mm;
+    font-size: 8pt;
+    color: var(--muted);
+    page-break-inside: avoid;
+  }
+  /* Fillable form controls */
+  .checkbox {
+    display: inline-block;
+    width: 8mm;
+    height: 8mm;
+    border: 1.4px solid var(--ink);
+    margin-right: 2mm;
+    vertical-align: middle;
+    border-radius: 1.5mm;
+    background: #fff;
+  }
+  .checkbox.checked { background: var(--ink); }
+  .checkbox.checked::after {
+    content: "\2713";
+    color: #fff;
+    font-size: 9pt;
+    line-height: 8mm;
+    text-align: center;
+    display: block;
+  }
+  label span.cb { font-weight: normal; }
+  .fillline {
+    display: inline-block;
+    border-bottom: 0.8px solid var(--ink);
+    min-width: 45mm;
+    height: 7mm;
+    vertical-align: bottom;
+  }
+  input.fill {
+    border: none;
+    border-bottom: 0.8px solid var(--ink);
+    background: transparent;
+    font: inherit;
+    width: 42mm;
+    padding: 0 0 1mm 0;
+    outline: none;
+  }
+  input.fill:focus { border-bottom-color: #2563eb; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9pt; page-break-inside: auto; }
+  th, td { border: 0.6px solid var(--line); padding: 1.6mm 2mm; text-align: left; vertical-align: top; }
+  th { background: var(--box); font-size: 8.5pt; }
+  td.blank { height: 8mm; }
+  .repeat-row td { height: 7mm; }
+  .two-col { column-count: 2; column-gap: 8mm; page-break-inside: avoid; }
+  .two-col h3 { break-inside: avoid; }
+  .two-col ul { break-inside: avoid-column; }
+  .nobreak { page-break-inside: avoid; }
+  .small-print { font-size: 7.5pt; color: var(--muted); margin-top: 1mm; }
+  /* Print-only behavior */
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .no-print { display: none !important; }
+    .page { padding: 14mm 14mm 14mm; }
+    .checkbox { border-color: var(--ink); }
+    table { page-break-inside: auto; }
+    tr { page-break-inside: avoid; }
+  }
+  @media screen {
+    body { background: #f3f4f6; padding: 10mm 0; }
+    .no-print { cursor: pointer; text-decoration: underline; color: #2563eb; }
+    input.fill { border-bottom-style: dashed; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+<h1>Identity Theft Freebies Kit</h1>
+<p class="subtitle">Printable &middot; fillable &middot; no account needed &middot; Asdale Dynamics, LLC &middot; Copyright (c) 2026 Asdale Dynamics, LLC</p>
+
+<p><strong>Purpose:</strong> This kit helps identity-theft victims work through credit freezes, FTC and police reports, creditor letters, and account alerts &mdash; without missing a step. Print it, fill it in by hand, and keep it with your identity-theft paperwork.</p>
+
+<p class="small-print">Educational use only; not legal, financial, or medical advice. None of your personal data is collected or transmitted by this page.</p>
+
+<!-- ======================== PERSONAL INFO ======================== -->
+<h2>1. Your information</h2>
+<p>Fill this out once, then refer to it when you call companies or mail letters.</p>
+<p>
+  Full name: <span class="fillline"><input type="text" class="fill" id="name"></span>&nbsp;&nbsp;
+  Date of birth: <span class="fillline"><input type="text" class="fill" id="dob"></span><br>
+  Social Security number (last 4): <span class="fillline"><input type="text" class="fill" id="ssn"></span>&nbsp;&nbsp;
+  Phone: <span class="fillline"><input type="text" class="fill" id="phone"></span><br>
+  Current address: <span class="fillline"><input type="text" class="fill" id="addr"></span>
+</p>
+<p>FTC Identity Theft Report filed: <span class="checkbox" id="cb-ftc" onclick="toggle(this)"></span> &nbsp; Police report filed: <span class="checkbox" id="cb-police" onclick="toggle(this)"></span> &nbsp; Police report number: <span class="fillline"><input type="text" class="fill" id="policenum"></span></p>
+
+<!-- ======================== CREDIT FREEZE ======================== -->
+<h2>2. Credit freezes &amp; fraud alerts</h2>
+<p>Place a freeze separately with all three bureaus. Freezes are free and do not affect your credit score.</p>
+<table>
+  <thead><tr><th style="width:22%">Bureau</th><th style="width:24%">Phone / online</th><th style="width:20%">Freeze placed?</th><th style="width:17%">Confirmation / PIN</th><th>Date</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td>Equifax</td><td>1-800-685-1111 &middot; equifax.com</td><td><span class="checkbox" id="cb-eq" onclick="toggle(this)"></span></td><td><span class="fillline"><input type="text" class="fill" id="pin-eq"></span></td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td>Experian</td><td>1-888-397-3742 &middot; experian.com</td><td><span class="checkbox" id="cb-ex" onclick="toggle(this)"></span></td><td><span class="fillline"><input type="text" class="fill" id="pin-ex"></span></td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td>TransUnion</td><td>1-888-909-8872 &middot; transunion.com</td><td><span class="checkbox" id="cb-tu" onclick="toggle(this)"></span></td><td><span class="fillline"><input type="text" class="fill" id="pin-tu"></span></td><td class="blank"></td></tr>
+  </tbody>
+</table>
+<p>
+  Fraud alert placed with one bureau (notifies the other two): <span class="checkbox" id="cb-alert" onclick="toggle(this)"></span>
+  &nbsp; Bureau: <span class="fillline"><input type="text" class="fill" id="alert-bureau"></span>&nbsp;&nbsp; Date: <span class="fillline"><input type="text" class="fill" id="alert-date"></span>
+</p>
+<p class="small-print">Credit freeze details: <i>See credit-freeze.md in this kit.</i></p>
+
+<!-- ======================== FTC / POLICE ======================== -->
+<h2>3. Official reports</h2>
+<table>
+  <thead><tr><th style="width:30%">Report</th><th style="width:34%">How to file</th><th style="width:16%">Done?</th><th style="width:10%">Date</th><th>Reference number</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row">
+      <td>FTC Identity Theft Report</td><td>IdentityTheft.gov (free, no account required)</td><td><span class="checkbox" id="cb-ftc2" onclick="toggle(this)"></span></td><td class="blank"></td><td class="blank"></td>
+    </tr>
+    <tr class="repeat-row">
+      <td>Police report</td><td>Local police department, non-emergency number</td><td><span class="checkbox" id="cb-police2" onclick="toggle(this)"></span></td><td class="blank"></td><td class="blank"></td>
+    </tr>
+  </tbody>
+</table>
+<p class="small-print">Details: <i>See ftc-police-report.md in this kit.</i></p>
+
+<div class="page-break"></div>
+
+<!-- ======================== CREDITOR LETTERS ======================== -->
+<h2>4. Letters sent to creditors &amp; bureaus</h2>
+<p>Send every letter by certified mail with return receipt requested. Keep copies. See creditor-letters.md for templates.</p>
+<table>
+  <thead><tr><th style="width:26%">Company / bureau</th><th style="width:20%">Letter type</th><th style="width:17%">Sent?</th><th style="width:17%">Certified mail #</th><th>Date</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td><span class="checkbox" onclick="toggle(this)"></span></td><td class="blank"></td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td><span class="checkbox" onclick="toggle(this)"></span></td><td class="blank"></td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td><span class="checkbox" onclick="toggle(this)"></span></td><td class="blank"></td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td><span class="checkbox" onclick="toggle(this)"></span></td><td class="blank"></td><td class="blank"></td></tr>
+  </tbody>
+</table>
+
+<div class="two-col">
+  <div>
+    <h3>Letter types to consider</h3>
+    <ul>
+      <li>Dispute letter to creditor or debt collector</li>
+      <li>Credit bureau dispute letter (Equifax, Experian, TransUnion)</li>
+      <li>Bank account closure / fraud notification letter</li>
+      <li>Debt collector cease-communication letter</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Enclose with each letter</h3>
+    <ul>
+      <li>Copy of FTC Identity Theft Report</li>
+      <li>Copy of police report (if you have one)</li>
+      <li>Proof of identity (copy of ID, never original)</li>
+      <li>Proof of the fraud (bills, statements)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ======================== ACCOUNT CHECKLIST ======================== -->
+<h2>5. Accounts &amp; agencies to alert</h2>
+<p>Check off each item that applies to you. Record the date and contact person for each.</p>
+
+<h3>Banks &amp; credit unions</h3>
+<table>
+  <thead><tr><th style="width:24%">Institution</th><th style="width:20%">Account type</th><th style="width:16%">Fraud?</th><th style="width:14%">Card replaced?</th><th>Date / contact</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+  </tbody>
+</table>
+
+<h3>Credit cards</h3>
+<table>
+  <thead><tr><th style="width:24%">Card issuer</th><th style="width:20%">Last 4 digits</th><th style="width:16%">Fraud?</th><th style="width:14%">Replacement received?</th><th>Date / conf. #</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+  </tbody>
+</table>
+
+<h3>Government agencies</h3>
+<table>
+  <thead><tr><th style="width:22%">Agency</th><th style="width:40%">Contact</th><th style="width:14%">Notified?</th><th>Reference / date</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td>Social Security Administration</td><td>ssa.gov &middot; 1-800-772-1213</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td>Internal Revenue Service</td><td>irs.gov/identitytheft &middot; 1-800-908-4490</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td>Federal Trade Commission</td><td>ReportFraud.ftc.gov</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td>U.S. Postal Inspection Service</td><td>uspis.gov</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td>Department of Motor Vehicles</td><td>Request replacement driver's license</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+  </tbody>
+</table>
+
+<h3>Utilities, phone &amp; internet</h3>
+<table>
+  <thead><tr><th style="width:22%">Provider</th><th style="width:22%">Account</th><th style="width:18%">Alerted?</th><th style="width:20%">Password / PIN added?</th><th>Date</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+  </tbody>
+</table>
+
+<h3>Email &amp; online accounts</h3>
+<table>
+  <thead><tr><th style="width:30%">Account</th><th style="width:24%">Password changed?</th><th style="width:24%">2FA turned on?</th><th>Date</th></tr></thead>
+  <tbody>
+    <tr class="repeat-row"><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+    <tr class="repeat-row"><td class="blank"></td><td>[ ] Yes &nbsp;[ ] No</td><td>[ ] Yes &nbsp;[ ] No</td><td class="blank"></td></tr>
+  </tbody>
+</table>
+
+<div class="credit">
+  <p><strong>Identity Theft Freebies Kit &mdash; Printable Checklist</strong><br>
+  Credit: Asdale Dynamics, LLC (Indiana, formed October 2026), founded by Dylan Asdale, registered nurse turned AI author.<br>
+  Copyright (c) 2026 Asdale Dynamics, LLC. Released under the MIT License.<br>
+  Educational use only; not legal, financial, or medical advice.</p>
+</p>
+
+</div>
+
+</div>
+
+<script>
+  function toggle(el) {
+    el.classList.toggle('checked');
+  }
+  // Screen-only hint (hidden when printed)
+  window.addEventListener('DOMContentLoaded', function () {
+    var hint = document.createElement('p');
+    hint.className = 'no-print small';
+    hint.textContent = 'Tip: check boxes by tapping them on screen. Use your browser Print command (Ctrl+P / Cmd+P) to print this kit. Background graphics are printed as drawn.';
+    document.body.insertBefore(hint, document.body.firstChild);
+  });
+</script>
+
+</body>
+</html>
